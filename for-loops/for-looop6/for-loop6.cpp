@@ -12,10 +12,13 @@ int main (){
     for(int i=1; i<=value; i++){
         if(value % i==0){
             c++;
-        }       
-        cout << (c==2 ?  "it is prime number": "it is not prime number");
-        
-    }   
+        }  
+    }
+
+    
+    cout << ((c==2) ?  "it is prime number": "it is not prime number") << "\n";
+    
+    
     return 0;
 }
 
