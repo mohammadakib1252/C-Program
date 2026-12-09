@@ -1,6 +1,5 @@
 #include <iostream> 
-#include <string> 
-
+#include <string>
 using namespace std;
 
 int main(){
@@ -30,19 +29,29 @@ int main(){
     }   case 3 : { cout << "multiplication: " << a*b  << "\n";
         break;
   
-    }   case 4 : { cout  << "division: "  << (float)a/b << "\n";
-        break;
+    }   case 4 :if(b!=0){
+         cout  << "division: "  << (float)a/b << "\n";
 
-    }   case 5 : { cout << "modulus: " << a%b << "\n"; 
-        break;
+    }   else {
+        cout << "division cannot calculate by zero" << "\n";
     }
-        default : {
-            cout << "you are not dial a valid input" << "\n";
-            break;
-        }
-        }
+        break;
 
+      case 5 : if(b!=0){
+        cout << "modulus: " << a%b << "\n";
+    }
+        else {
+        cout << "modulus cannot calculte  by zero" << "\n";
+    }
+        break;
     
+        default :{
+        cout << "you are not dial a valid input" << "\n";
+    }
+        break;
+    
+    }
+
         return 0;
         
         
