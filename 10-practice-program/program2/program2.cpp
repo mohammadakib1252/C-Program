@@ -4,9 +4,10 @@
 using namespace std;
 
 int main(){
-    int a , b;
+    int a , b, num;
     int operation;
     int addition, substraction, divide, multiplication, modulus;
+    float value;
 
     cout << "enter the value of a:" << "\n";
     cin >> a;
@@ -18,39 +19,30 @@ int main(){
     cin >> operation;
 
     
-
+    
     switch(operation){
-        case 1 : { cout << "addition" << a+b << "\n"; 
+        case 1 : { cout << "addition: " << a+b << "\n"; 
         break;
 
-    }   case 2 : { cout << "substraction" << a-b << "\n";
+    }   case 2 : { cout << "substraction: " << a-b << "\n";
         break;
 
-    }   case 3 : { cout << "multiplication" << a*b  << "\n";
+    }   case 3 : { cout << "multiplication: " << a*b  << "\n";
+        break;
+  
+    }   case 4 : { cout  << "division: "  << (float)a/b << "\n";
         break;
 
-    }   case 4 : "division";
+    }   case 5 : { cout << "modulus: " << a%b << "\n"; 
         break;
-
-        case 5 : "modulus";
-        break;
-        
-        default : " you are not dial a valid input";
+    }
+        default : {
+            cout << "you are not dial a valid input" << "\n";
+            break;
+        }
         }
 
-        if('4'){
-            int num = a, b;
-            float value = (int) num;
-        }
-        else {
-            float value = a, b;
-            int num = value;
-        }
-        cout << '5' << "\n";
-
-
-
-
+    
         return 0;
         
         
