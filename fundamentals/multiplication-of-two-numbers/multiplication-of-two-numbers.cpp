@@ -8,7 +8,6 @@ int main () {
 
     multiplication = a*b;
 
-
     cout << "answer is=" << a*b;
 
     return 0;

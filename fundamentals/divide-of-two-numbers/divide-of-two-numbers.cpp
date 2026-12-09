@@ -8,7 +8,7 @@ int main (){
 
     divide = a/b;
 
-    cout << "answer is=" << a/b ;
+    cout << "answer is=" << divide;
     
     return 0;
     

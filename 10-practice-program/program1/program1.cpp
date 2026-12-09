@@ -9,7 +9,7 @@ int main(){
     double percentage;
 
     cout << "enter student name:" << endl;
-    cin >> name;
+    getline(cin, name);
 
     cout << "enter student age:" << endl;
     cin >> age;

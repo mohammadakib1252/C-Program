@@ -8,6 +8,6 @@ int main (){
      
     sum = a+b ;
 
-cout << " sum of two number is= " << a+b ;
+cout << " sum of two number is= " << sum;
 return 0;
 }
