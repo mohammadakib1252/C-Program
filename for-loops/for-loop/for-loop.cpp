@@ -8,7 +8,7 @@ int main (){
    { cout << "enter the value" << "\n";
     cin >> value;}
 
-    for(int i=1; i<=50; i+=1){
+    for(int i=1; i<=value; i+=1){
         cout << "hello akib" << "\n";
     }
 
